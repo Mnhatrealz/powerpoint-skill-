@@ -1,8 +1,10 @@
 # PowerPoint Retro Classroom & Morph AI Skill
 
-Bộ **AI Agent Skill + Kho 2.171+ Tài nguyên Đồ họa Vector (SVG)** chuyên tạo bài thuyết trình PowerPoint (`.pptx`) đa chủ đề (**Cây cối – Lịch sử – Văn học – Địa lý – Khoa học STEM – Kỹ năng sống**) theo phong cách **Minh họa Lớp học Canva (Retro Classroom / Neo-Brutalist)** kết hợp hiệu ứng chuyển cảnh **Morph (`p159:morph` `byObject`)**, **biểu đồ cột chỉnh sửa trực tiếp**, **quy tắc 6×6 ít chữ**, và **dải nguồn chữ trắng độ tương phản cao**.
+Bộ **AI Agent Skill + Kho 3.221+ Tài nguyên Đồ họa Vector (SVG)** chuyên tạo bài thuyết trình PowerPoint (`.pptx`) đa chủ đề (**Cây cối – Lịch sử – Văn học – Địa lý – Khoa học STEM – 3D Isometric – 2D Sơ đồ – Con người Tương tác – Kỹ năng sống**) theo phong cách **Minh họa Lớp học Canva (Retro Classroom / Neo-Brutalist)** kết hợp hiệu ứng chuyển cảnh **Morph (`p159:morph` `byObject`)**, **biểu đồ cột chỉnh sửa trực tiếp**, **quy tắc 6×6 ít chữ**, và **dải nguồn chữ trắng độ tương phản cao**.
 
 ![Multi-Topic Vector Showcase](assets/previews/topics_showcase.png)
+
+![3D, 2D & People Interactions Showcase](assets/previews/3d_2d_people_showcase.png)
 
 ![Demo 15 Slide Preview](assets/previews/demo_15_slides_grid.png)
 
@@ -10,8 +12,12 @@ Bộ **AI Agent Skill + Kho 2.171+ Tài nguyên Đồ họa Vector (SVG)** chuy�
 
 ## Điểm nổi bật của Skill
 
-- **2.171+ Tài nguyên Đồ họa SVG chia thành 23 nhóm chủ đề (có nguồn gốc & bản quyền rõ ràng)** trong `assets/catalog.json`:
-  - **321 minh họa Retro Classroom tự thiết kế** (`assets/classroom-custom/`, giấy phép **MIT**):
+- **3.221+ Tài nguyên Đồ họa SVG chia thành 26 nhóm chủ đề (có nguồn gốc & bản quyền rõ ràng)** trong `assets/catalog.json`:
+  - **1.371 minh họa tự thiết kế** (`assets/classroom-custom/`, giấy phép **MIT**), bao gồm:
+    - **321 SVG Retro Classroom đa chủ đề** (cây cối, lịch sử, văn học, địa lý, khoa học STEM, nhân vật, ruy-băng, nhãn số)
+    - **350 SVG 3D Isometric & Khối nổi** (`3d-isometric/`): khối lập phương, trụ, kim tự tháp, biểu đồ cột 3D, khiên bảo vệ, tên lửa, não bộ, cúp, kim cương 3D
+    - **350 SVG 2D Flat & Sơ đồ trực quan** (`2d-flat-pack/`): sơ đồ Venn, phễu, timeline, mindmap, đồng hồ đo, huy hiệu, thẻ giao diện
+    - **350 SVG Con người Tương tác** (`people-interactions/`): bắt tay, đập tay, an ủi bạn buồn, nâng đỡ, đọc sách chung, thầy cô hướng dẫn, bảo vệ bạn, lên tiếng, làm việc nhóm 3 người
     - **Cây cối & Sinh thái** (`botany-trees/` — 24 SVG): cây cổ thụ, cây thông, cây dừa, lũy tre Việt Nam, hoa sen, hoa hướng dương, đào xuân, tulip, mầm cây, quang hợp, bộ rễ...
     - **Lịch sử & Văn hóa** (`history-culture/` — 24 SVG): Trống đồng Đông Sơn, Khuê Văn Các, nón lá, cuộn sử liệu, đồng hồ cát, thành cổ, kim tự tháp, cột Hy Lạp, thuyền buồm, đuốc, bút lông...
     - **Văn học & Nghệ thuật** (`literature-arts/` — 23 SVG): sách mở tỏa sáng, bút máy, mặt nạ kịch, bảng pha màu, ghi-ta, vĩ cầm, máy đánh chữ, đèn bàn, tách trà, dấu trích dẫn...
@@ -99,6 +105,6 @@ powerpoint-skill-/
 ---
 
 ## Bản quyền & Nguồn Dữ liệu
-- Mã nguồn Python, tài liệu và **321 SVG tự thiết kế** (`assets/classroom-custom/`): Giấy phép **MIT**.
+- Mã nguồn Python, tài liệu và **1.371 SVG tự thiết kế** (`assets/classroom-custom/`): Giấy phép **MIT**.
 - **1.850 biểu tượng vector** (`assets/stickers-openmoji/`): Dự án **OpenMoji 15.0.0** (Giấy phép **CC-BY-SA 4.0**, https://openmoji.org).
 - **Ảnh minh họa demo** (nếu dùng ảnh thực tế Pexels): Nguồn Pexels Free License.

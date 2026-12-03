@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180"><g stroke="#231F20" stroke-width="2.4" stroke-linejoin="round">
+            <g transform="rotate(-35 90 90)">
+              <rect x="70" y="42" width="20" height="96" fill="#F9A836"/><rect x="90" y="42" width="20" height="96" fill="#D9861C"/>
+              <polygon points="70,138 110,138 90,168" fill="#FCF6EA"/><rect x="70" y="24" width="40" height="18" fill="#FCD074"/>
+            </g></g></svg>
