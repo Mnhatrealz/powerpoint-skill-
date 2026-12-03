@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="220" viewBox="0 0 170 220">
+      <g stroke="#231F20" stroke-width="2.4" stroke-linejoin="round">
+        <line x1="85" y1="84" x2="85" y2="152" stroke="#78B14B" stroke-width="6"/>
+        <polygon points="54,150 116,150 106,204 64,204" fill="#E78247"/>
+        <ellipse cx="85" cy="46" rx="10" ry="22" fill="#FCF6EA" transform="rotate(0 85 74)"/><ellipse cx="85" cy="46" rx="10" ry="22" fill="#FCF6EA" transform="rotate(45 85 74)"/><ellipse cx="85" cy="46" rx="10" ry="22" fill="#FCF6EA" transform="rotate(90 85 74)"/><ellipse cx="85" cy="46" rx="10" ry="22" fill="#FCF6EA" transform="rotate(135 85 74)"/><ellipse cx="85" cy="46" rx="10" ry="22" fill="#FCF6EA" transform="rotate(180 85 74)"/><ellipse cx="85" cy="46" rx="10" ry="22" fill="#FCF6EA" transform="rotate(225 85 74)"/><ellipse cx="85" cy="46" rx="10" ry="22" fill="#FCF6EA" transform="rotate(270 85 74)"/><ellipse cx="85" cy="46" rx="10" ry="22" fill="#FCF6EA" transform="rotate(315 85 74)"/>
+        <circle cx="85" cy="74" r="16" fill="#F7B731"/>
+      </g>
+    </svg>

@@ -3,10 +3,11 @@ name: powerpoint-retro-morph
 description: >-
   Build polished, Canva-style Retro Classroom / Neo-Brutalist PowerPoint (.pptx) decks
   with native OpenXML Morph transitions (p159:morph), strict 6x6 slide readability,
-  1,135+ sourced vector & sticker assets, Polaroid photo framing, editable native charts,
+  2,171+ sourced vector & sticker assets (Botany, History, Literature, Geography, Science STEM,
+  Education, Health, Tech), Polaroid photo framing, editable native charts,
   and clear white-on-dark source footers. Use when the user asks to create or redesign
-  a PowerPoint presentation with Morph animations, classroom illustrations, charts, and
-  cited sources.
+  a PowerPoint presentation across any school or research topic with Morph animations,
+  illustrations, charts, and cited sources.
 ---
 
 # PowerPoint Retro Classroom & Morph Skill

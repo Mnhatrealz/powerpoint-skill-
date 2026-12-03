@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="260" viewBox="0 0 200 260">
+      <g stroke="#231F20" stroke-width="2.4" stroke-linejoin="round">
+        <line x1="100" y1="120" x2="100" y2="246" stroke="#78B14B" stroke-width="8" stroke-linecap="round"/>
+        <path d="M 100,192 Q 52,164 46,192 Q 72,210 100,192 Z" fill="#95C15B"/>
+        <path d="M 100,174 Q 148,146 154,174 Q 128,192 100,174 Z" fill="#78B14B"/>
+        <ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(0 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(30 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(60 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(90 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(120 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(150 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(180 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(210 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(240 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(270 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(300 100 94)"/><ellipse cx="100" cy="48" rx="14" ry="30" fill="#F7B731" transform="rotate(330 100 94)"/>
+        <circle cx="100" cy="94" r="32" fill="#8C5A3C"/>
+      </g>
+    </svg>

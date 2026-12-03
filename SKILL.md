@@ -3,15 +3,16 @@ name: powerpoint-retro-morph
 description: >-
   Build polished, Canva-style Retro Classroom / Neo-Brutalist PowerPoint (.pptx) decks
   with native OpenXML Morph transitions (p159:morph), strict 6x6 slide readability,
-  1,135+ sourced vector & sticker assets, Polaroid photo framing, editable native charts,
+  2,171+ sourced vector & sticker assets (Botany, History, Literature, Geography, Science STEM,
+  Education, Health, Tech), Polaroid photo framing, editable native charts,
   and clear white-on-dark source footers. Use when the user asks to create or redesign
-  a PowerPoint presentation with Morph animations, classroom illustrations, charts, and
-  cited sources.
+  a PowerPoint presentation across any school or research topic with Morph animations,
+  illustrations, charts, and cited sources.
 ---
 
 # PowerPoint Retro Classroom & Morph Skill
 
-Design and generate high-craft `.pptx` presentations combining **Canva Retro Storybook / Neo-Brutalist Classroom** aesthetics with **true OpenXML `p159:morph` (`byObject`)** animations, **1,135+ indexed SVG illustrations & stickers**, **editable PowerPoint charts**, and **strict 6×6 copy discipline**.
+Design and generate high-craft `.pptx` presentations combining **Canva Retro Storybook / Neo-Brutalist Classroom** aesthetics with **true OpenXML `p159:morph` (`byObject`)** animations, **2,171+ indexed SVG illustrations & stickers**, **editable PowerPoint charts**, and **strict 6×6 copy discipline**.
 
 ## Core Rules (Always Enforce)
 
@@ -32,7 +33,8 @@ Design and generate high-craft `.pptx` presentations combining **Canva Retro Sto
 
 ## Workflow
 
-1. **Discover & Select Assets (`1,135+` SVGs available)**:
+1. **Discover & Select Assets (`2,171+` SVGs across 23 categories)**:
+   - See [Subject Theme Guide](./references/subject-themes.md) for Botany/Trees, History/Culture, Literature/Arts, Geography/World, and Science STEM palettes.
    - Search the local catalog in [assets/catalog.json](./assets/catalog.json):
      ```bash
      python scripts/asset_catalog.py --stats
@@ -61,3 +63,4 @@ Design and generate high-craft `.pptx` presentations combining **Canva Retro Sto
 
 - [OpenXML Morph & Transition Spec](./references/morph-openxml-spec.md)
 - [Retro Classroom Design System](./references/design-system-retro-classroom.md)
+- [Subject Theme Guide (Botany, History, Literature, Geography, Science)](./references/subject-themes.md)

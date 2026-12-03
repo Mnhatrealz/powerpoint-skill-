@@ -1,6 +1,8 @@
 # PowerPoint Retro Classroom & Morph AI Skill
 
-Bộ **AI Agent Skill + Kho 1.135+ Tài nguyên Đồ họa Vector (SVG)** chuyên tạo bài thuyết trình PowerPoint (`.pptx`) phong cách **Minh họa Lớp học Canva (Retro Classroom / Neo-Brutalist)** kết hợp hiệu ứng chuyển cảnh **Morph (`p159:morph` `byObject`)**, **biểu đồ cột chỉnh sửa trực tiếp**, **quy tắc 6×6 ít chữ**, và **dải nguồn chữ trắng độ tương phản cao**.
+Bộ **AI Agent Skill + Kho 2.171+ Tài nguyên Đồ họa Vector (SVG)** chuyên tạo bài thuyết trình PowerPoint (`.pptx`) đa chủ đề (**Cây cối – Lịch sử – Văn học – Địa lý – Khoa học STEM – Kỹ năng sống**) theo phong cách **Minh họa Lớp học Canva (Retro Classroom / Neo-Brutalist)** kết hợp hiệu ứng chuyển cảnh **Morph (`p159:morph` `byObject`)**, **biểu đồ cột chỉnh sửa trực tiếp**, **quy tắc 6×6 ít chữ**, và **dải nguồn chữ trắng độ tương phản cao**.
+
+![Multi-Topic Vector Showcase](assets/previews/topics_showcase.png)
 
 ![Demo 15 Slide Preview](assets/previews/demo_15_slides_grid.png)
 
@@ -8,9 +10,15 @@ Bộ **AI Agent Skill + Kho 1.135+ Tài nguyên Đồ họa Vector (SVG)** chuy�
 
 ## Điểm nổi bật của Skill
 
-- **1.135+ Tài nguyên Đồ họa SVG có nguồn rõ ràng** (đã lập chỉ mục trong `assets/catalog.json`):
-  - **135 minh họa Retro Classroom tự thiết kế** (`assets/classroom-custom/`): 16 nhân vật học sinh/giáo viên đa tư thế, 20 đạo cụ & bối cảnh lớp học, 24 băng tiêu đề nghiêng/bảng trắng/giấy nhớ/khung Polaroid, 30 mũi tên/biểu đồ mini/dấu hiệu vẽ tay, 45 huy hiệu số `01–12` và đáp án `A–D`.
-  - **1.000 biểu tượng nét mực phẳng OpenMoji 15.0.0** (`assets/stickers-openmoji/`, giấy phép **CC-BY-SA 4.0**) chia thành 10 nhóm chủ đề: Giáo dục – Văn phòng, Con người – Cử chỉ, Cảm xúc, An toàn – Sức khỏe, Truyền thông – Công nghệ, Thiên nhiên, Giải thưởng – Hoạt động, Địa điểm, Mũi tên – Ký hiệu, Đồ vật.
+- **2.171+ Tài nguyên Đồ họa SVG chia thành 23 nhóm chủ đề (có nguồn gốc & bản quyền rõ ràng)** trong `assets/catalog.json`:
+  - **321 minh họa Retro Classroom tự thiết kế** (`assets/classroom-custom/`, giấy phép **MIT**):
+    - **Cây cối & Sinh thái** (`botany-trees/` — 24 SVG): cây cổ thụ, cây thông, cây dừa, lũy tre Việt Nam, hoa sen, hoa hướng dương, đào xuân, tulip, mầm cây, quang hợp, bộ rễ...
+    - **Lịch sử & Văn hóa** (`history-culture/` — 24 SVG): Trống đồng Đông Sơn, Khuê Văn Các, nón lá, cuộn sử liệu, đồng hồ cát, thành cổ, kim tự tháp, cột Hy Lạp, thuyền buồm, đuốc, bút lông...
+    - **Văn học & Nghệ thuật** (`literature-arts/` — 23 SVG): sách mở tỏa sáng, bút máy, mặt nạ kịch, bảng pha màu, ghi-ta, vĩ cầm, máy đánh chữ, đèn bàn, tách trà, dấu trích dẫn...
+    - **Địa lý & Thế giới** (`geography-world/` — 25 SVG): dãy núi tuyết, núi lửa, đảo nhiệt đới, hải đăng, khinh khí cầu, sa mạc, sông thung lũng, bản đồ châu lục, cấu tạo Trái Đất, thời tiết...
+    - **Khoa học STEM, Toán & Công nghệ** (`science-stem/` — 30 SVG): kính hiển vi, bình tam giác, ống nghiệm, nguyên tử, chuỗi DNA, nam châm, lăng kính cầu vồng, tên lửa, Sao Thổ, kính thiên văn, robot AI, vi mạch, khối 3D, số Pi...
+    - **Huy hiệu & Ký hiệu lớp học** (`characters/`, `scenes-props/`, `ribbons-frames/`, `arrows-diagrams/`, `badges-numbers/`, `topic-badges/` — 195 SVG).
+  - **1.850 biểu tượng nét mực phẳng OpenMoji 15.0.0** (`assets/stickers-openmoji/`, giấy phép **CC-BY-SA 4.0**) phân loại theo 12 nhóm (`botany-nature`, `history-culture`, `literature-arts`, `geography-places`, `science-tech`, `education-office`, `people-society`, `emotions-expressions`, `health-safety`, `sports-awards`, `food-daily`, `symbols-arrows`).
   - **24 PNG lõi dựng sẵn** (`assets/pre-rendered-core/`) dùng ngay không cần cài thêm công cụ.
 - **100% Hiệu ứng Morph OpenXML chuẩn (`p159:morph` `option="byObject"`)**:
   - Hỗ trợ chuỗi **"Múa Morph" mở đầu tự động chuyển tiếp** (`advTm="1800"`), tự động gán tiền tố khớp nối `!!...`, và kèm thẻ `<mc:Fallback>` dạng `Fade` cho trình xem cũ.
@@ -91,6 +99,6 @@ powerpoint-skill-/
 ---
 
 ## Bản quyền & Nguồn Dữ liệu
-- Mã nguồn Python, tài liệu và **135 SVG tự thiết kế** (`assets/classroom-custom/`): Giấy phép **MIT**.
-- **1.000 biểu tượng vector** (`assets/stickers-openmoji/`): Dự án **OpenMoji 15.0.0** (Giấy phép **CC-BY-SA 4.0**, https://openmoji.org).
+- Mã nguồn Python, tài liệu và **321 SVG tự thiết kế** (`assets/classroom-custom/`): Giấy phép **MIT**.
+- **1.850 biểu tượng vector** (`assets/stickers-openmoji/`): Dự án **OpenMoji 15.0.0** (Giấy phép **CC-BY-SA 4.0**, https://openmoji.org).
 - **Ảnh minh họa demo** (nếu dùng ảnh thực tế Pexels): Nguồn Pexels Free License.

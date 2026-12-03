@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="90" viewBox="0 0 180 90">
+          <rect x="14" y="14" width="156" height="64" rx="10" fill="#231F20"/>
+          <rect x="8" y="8" width="156" height="64" rx="10" fill="#E8C79A" stroke="#231F20" stroke-width="2.5"/>
+          <text x="86" y="50" text-anchor="middle" font-family="Cambria, Georgia, serif" font-size="30" font-weight="bold" fill="#231F20">BC</text>
+        </svg>
