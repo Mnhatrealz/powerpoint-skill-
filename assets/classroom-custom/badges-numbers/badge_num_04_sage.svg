@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="110" viewBox="0 0 110 110">
+              <circle cx="58" cy="58" r="42" fill="#231F20"/>
+              <circle cx="52" cy="52" r="42" fill="#82B98B" stroke="#231F20" stroke-width="2.6"/>
+              <text x="52" y="65" text-anchor="middle" font-family="Cambria, Georgia, serif" font-size="36" font-weight="bold" fill="#231F20">04</text>
+            </svg>

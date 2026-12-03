@@ -1,0 +1,25 @@
+---
+name: powerpoint-retro-morph
+description: >-
+  Build polished, Canva-style Retro Classroom / Neo-Brutalist PowerPoint (.pptx) decks
+  with native OpenXML Morph transitions (p159:morph), strict 6x6 slide readability,
+  1,135+ sourced vector & sticker assets, Polaroid photo framing, editable native charts,
+  and clear white-on-dark source footers. Use when the user asks to create or redesign
+  a PowerPoint presentation with Morph animations, classroom illustrations, charts, and
+  cited sources.
+---
+
+# PowerPoint Retro Classroom & Morph Skill
+
+See the root skill documentation and scripts at `../../../SKILL.md`, `../../../scripts/`, and `../../../assets/catalog.json`.
+
+## Quick Commands (run from repository root)
+
+1. Search 1,135+ assets:
+   `python scripts/asset_catalog.py --query "school" --limit 20`
+2. Render SVGs to die-cut sticker PNGs:
+   `python scripts/render_assets.py --ids rc_char_boy_waving om_1f392 --sticker`
+3. Build `.pptx` from JSON spec:
+   `python scripts/build_deck.py examples/school-violence-demo.json --out demo.pptx`
+4. Verify OpenXML Morph, 6x6 rule, white footers, and render previews:
+   `python scripts/verify_deck.py demo.pptx --preview-dir previews`

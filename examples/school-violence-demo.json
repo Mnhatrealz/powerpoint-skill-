@@ -1,0 +1,99 @@
+{
+  "title": "Bạo lực Học đường — Demo Retro Classroom Morph",
+  "slides": [
+    {
+      "wall": {"rect": [0, 0, 13.333, 0.12], "color": "WALL_BLUE", "border": false},
+      "rib1": {"rect": [0.62, 2.08, 4.35, 0.78], "rot": -3.2, "color": "WALL_BLUE", "text": "Mỗi ngày đến trường", "font_pt": 24},
+      "rib2": {"rect": [1.38, 2.82, 4.15, 0.78], "rot": 1.8, "color": "RIBBON_ORANGE", "text": "Có thật sự vui?", "font_pt": 24},
+      "images": [
+        {"name": "!!prop_sun", "asset": "prop_sun_clouds.png", "rect": [0.55, 0.25, 4.30, 1.88]},
+        {"name": "!!prop_flags", "asset": "prop_bunting_flags.png", "rect": [8.75, 0.08, 3.95, 1.04]},
+        {"name": "!!prop_gate", "asset": "prop_school_gate.png", "rect": [6.05, 2.02, 5.35, 4.16]},
+        {"name": "!!prop_grass", "asset": "prop_grass.png", "rect": [0.38, 4.86, 1.62, 1.38]},
+        {"name": "!!char_boy", "asset": "char_presenter_boy.png", "rect": [4.18, 3.34, 2.05, 2.84]},
+        {"name": "!!char_girl", "asset": "char_student_girl.png", "rect": [10.65, 3.38, 1.75, 2.80]},
+        {"name": "!!stk_plane", "asset": "prop_paper_plane.png", "rect": [0.35, 3.68, 1.30, 0.94], "rot": -18},
+        {"name": "!!stk_bell", "asset": "stk_bell.png", "rect": [5.95, 1.35, 0.90, 0.90], "rot": -16},
+        {"name": "!!stk_bag", "asset": "stk_backpack.png", "rect": [2.25, 4.92, 0.92, 0.92], "rot": 12},
+        {"name": "!!stk_books", "asset": "stk_books.png", "rect": [3.25, 5.18, 0.86, 0.86], "rot": -10}
+      ],
+      "floor_subtitle": "Chuyên đề Kỹ năng Mềm",
+      "source": "Đồ họa: Retro Classroom Vector (MIT) & OpenMoji (CC-BY-SA 4.0) / Twemoji (CC-BY 4.0)",
+      "notes": "Slide mở đầu chờ diễn giả click để chạy chuỗi Morph giới thiệu."
+    },
+    {
+      "adv_tm_ms": 1800,
+      "morph_dur_ms": 1050,
+      "wall": {"rect": [4.55, 0, 8.783, 6.18], "color": "WALL_ORANGE", "border": true},
+      "rib1": {"rect": [0.52, 0.50, 3.85, 0.76], "rot": 2.6, "color": "RIBBON_ORANGE", "text": "Đằng sau tiếng cười", "font_pt": 23},
+      "rib2": {"rect": [0.75, 1.24, 3.95, 0.76], "rot": -2.2, "color": "CREAM", "text": "Là những vết thương!", "font_pt": 23},
+      "cards": [
+        {"name": "!!card_1", "rect": [5.05, 4.35, 2.25, 1.38], "color": "CREAM", "kpi_tag": "32%", "kpi_size": 34, "center": true, "lines": ["từng bị bắt nạt"], "font_pt": 15}
+      ],
+      "images": [
+        {"name": "!!prop_sun", "asset": "prop_sun_clouds.png", "rect": [0.25, 2.15, 3.05, 1.32]},
+        {"name": "!!prop_flags", "asset": "prop_bunting_flags.png", "rect": [7.65, 0.06, 4.10, 1.06]},
+        {"name": "!!prop_gate", "asset": "prop_school_gate.png", "rect": [0.42, 3.18, 3.65, 2.80]},
+        {"name": "!!prop_grass", "asset": "prop_grass.png", "rect": [11.55, 5.05, 1.30, 1.12]},
+        {"name": "!!char_boy", "asset": "char_presenter_boy.png", "rect": [3.88, 3.65, 1.75, 2.42]},
+        {"name": "!!char_girl", "asset": "char_student_girl.png", "rect": [11.82, 3.12, 1.38, 2.22]},
+        {"name": "!!stk_plane", "asset": "prop_paper_plane.png", "rect": [10.95, 0.42, 1.65, 1.18], "rot": 18},
+        {"name": "!!stk_bell", "asset": "stk_bell.png", "rect": [4.92, 0.35, 1.12, 1.12], "rot": 28},
+        {"name": "!!stk_bag", "asset": "stk_backpack.png", "rect": [0.25, 4.95, 0.85, 0.85], "rot": -26},
+        {"name": "!!stk_books", "asset": "stk_books.png", "rect": [3.45, 2.28, 0.88, 0.88], "rot": 24},
+        {"name": "!!stk_warn", "asset": "stk_warning.png", "rect": [6.08, 1.82, 1.25, 1.25], "rot": -14}
+      ],
+      "floor_subtitle": "Góc khuất sau cổng trường",
+      "source": "Nguồn: UNESCO (2019) • Tự chuyển tiếp Morph sau 1.8 giây",
+      "notes": "Cảnh chuyển tiếp động học trước khi vào nội dung chính."
+    },
+    {
+      "morph_dur_ms": 1150,
+      "wall": {"rect": [4.55, 0, 8.783, 6.18], "color": "WALL_BLUE", "border": true},
+      "rib1": {"rect": [0.55, 0.44, 3.45, 0.72], "rot": -2.8, "color": "RIBBON_BEIGE", "text": "Những Con số", "font_pt": 25},
+      "rib2": {"rect": [1.00, 1.12, 3.15, 0.72], "rot": 2.0, "color": "RIBBON_ORANGE", "text": "Biết nói", "font_pt": 25},
+      "whiteboard": {"rect": [4.88, 1.28, 7.82, 4.64]},
+      "cards": [
+        {"name": "!!card_1", "rect": [0.58, 2.08, 3.68, 1.82], "color": "RIBBON_ORANGE", "kpi_tag": "466 vụ", "kpi_size": 38, "center": true, "lines": ["Năm học 2023–2024 cả nước"], "font_pt": 17.5},
+        {"name": "!!card_2", "rect": [0.58, 4.10, 3.68, 1.82], "color": "CREAM", "kpi_tag": "1.453 em", "kpi_size": 38, "center": true, "lines": ["Học sinh liên quan trực tiếp"], "font_pt": 17.5}
+      ],
+      "chart": {
+        "heading": "Tỷ lệ theo hình thức (%)",
+        "heading_rect": [5.20, 1.50, 7.18, 0.42],
+        "rect": [5.15, 1.98, 7.28, 3.72],
+        "categories": ["Lời nói", "Thể chất", "Bắt nạt chung", "Qua mạng VN"],
+        "values": [37, 33, 32, 21]
+      },
+      "images": [
+        {"name": "!!stk_mag", "asset": "stk_magnifier.png", "rect": [11.72, 0.20, 0.92, 0.92], "rot": -14}
+      ],
+      "source": "Nguồn: Bộ GD&ĐT (2023–2024), UNESCO (2019), UNICEF Việt Nam • Biểu đồ chỉnh sửa trực tiếp",
+      "notes": "Slide mẫu có Biểu đồ cột chỉnh sửa trực tiếp kết hợp thẻ số liệu Bộ GD&ĐT."
+    },
+    {
+      "morph_dur_ms": 1200,
+      "wall": {"rect": [5.95, 0, 7.383, 6.18], "color": "WALL_SAGE", "border": true},
+      "rib1": {"rect": [7.55, 0.50, 3.15, 0.74], "rot": -2.5, "color": "CREAM", "text": "Lá chắn", "font_pt": 25},
+      "rib2": {"rect": [7.25, 1.20, 4.15, 0.74], "rot": 1.8, "color": "RIBBON_ORANGE", "text": "Phòng chống Chung", "font_pt": 25},
+      "whiteboard": {
+        "rect": [6.35, 1.88, 6.30, 3.90],
+        "top_pad": 0.24,
+        "font_pt": 20.5,
+        "bullets": [
+          "Học sinh: Lên tiếng, không hùa",
+          "Gia đình: Lắng nghe, đồng hành",
+          "Nhà trường: Tư vấn tâm lý",
+          "Xã hội: Không gian mạng sạch"
+        ]
+      },
+      "images": [
+        {"name": "!!prop_window", "asset": "prop_window_plant.png", "rect": [0.25, 0.72, 2.85, 5.35]},
+        {"name": "!!prop_bulb", "asset": "prop_lightbulb.png", "rect": [5.82, 1.15, 1.12, 1.28]},
+        {"name": "!!stk_heart", "asset": "stk_heart_mend.png", "rect": [3.95, 0.92, 0.85, 0.85], "rot": -10},
+        {"name": "!!stk_shield", "asset": "stk_shield.png", "rect": [3.85, 2.75, 1.45, 1.45], "rot": 0}
+      ],
+      "source": "Nguồn: Nghị định 80/2017/NĐ-CP & Bộ GD&ĐT • Đồ họa: Retro Classroom & Twemoji",
+      "notes": "Chuyển sang tường xanh lá dịu nhấn mạnh giải pháp đồng bộ 4 trụ cột."
+    }
+  ]
+}
