@@ -20,7 +20,8 @@ See the root skill documentation and scripts at `../../../SKILL.md`, `../../../s
    `python scripts/asset_catalog.py --query "school" --limit 20`
 2. Render SVGs to die-cut sticker PNGs:
    `python scripts/render_assets.py --ids rc_char_boy_waving om_1f392 --sticker`
-3. Build `.pptx` from JSON spec:
-   `python scripts/build_deck.py examples/school-violence-demo.json --out demo.pptx`
+3. Build `.pptx` from JSON spec (with any of the 14 visual themes):
+   `python scripts/build_deck.py examples/school-violence-demo.json --theme bento-dark --out demo.pptx`
+   List all 14 themes: `python scripts/build_deck.py --list-themes`
 4. Verify OpenXML Morph, 6x6 rule, white footers, and render previews:
    `python scripts/verify_deck.py demo.pptx --preview-dir previews`

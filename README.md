@@ -6,6 +6,8 @@ Bộ **AI Agent Skill + Kho 3.221+ Tài nguyên Đồ họa Vector (SVG)** chuy�
 
 ![3D, 2D & People Interactions Showcase](assets/previews/3d_2d_people_showcase.png)
 
+![14 Visual Themes Showcase](assets/previews/themes_showcase.png)
+
 ![Demo 15 Slide Preview](assets/previews/demo_15_slides_grid.png)
 
 ---
