@@ -46,8 +46,8 @@ Design and generate high-craft `.pptx` presentations combining **Canva Retro Sto
      ```bash
      python scripts/render_assets.py --ids rc_char_girl_shield om_1f392 om_1f4da --sticker
      ```
-3. **Build the Presentation (`.pptx`) with 14 Visual Themes**:
-   - Generate from a structured JSON deck specification (see [examples/school-violence-demo.json](./examples/school-violence-demo.json)) and choose any of the **14 built-in themes** (`retro-classroom`, `bento-dark`, `swiss-editorial`, `paper-scrapbook`, `cyber-hud`, `bauhaus-geo`, `pastel-kawaii`, `dark-luxury`, `newspaper-zine`, `chalkboard`, `botanical-herbarium`, `blueprint`, `comic-pop`, `japanese-wabisabi`):
+3. **Build the Presentation (`.pptx`) with 15 Visual Themes**:
+   - Generate from a structured JSON deck specification (see [examples/school-violence-demo.json](./examples/school-violence-demo.json)) and choose any of the **15 built-in themes** (`retro-classroom`, `historical-epic`, `bento-dark`, `swiss-editorial`, `paper-scrapbook`, `cyber-hud`, `bauhaus-geo`, `pastel-kawaii`, `dark-luxury`, `newspaper-zine`, `chalkboard`, `botanical-herbarium`, `blueprint`, `comic-pop`, `japanese-wabisabi`):
      ```bash
      python scripts/build_deck.py --list-themes
      python scripts/build_deck.py examples/school-violence-demo.json --theme bento-dark --out output.pptx
