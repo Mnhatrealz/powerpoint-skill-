@@ -53,6 +53,7 @@ Design and generate high-craft `.pptx` presentations combining **Canva Retro Sto
      python scripts/build_deck.py examples/school-violence-demo.json --theme bento-dark --out output.pptx
      ```
    - Supports tilted/straight 2-tier ribbons, double-framed boards, KPI/content cards, Polaroid photos, native editable `COLUMN_CLUSTERED` charts, rotated floating stickers, and Speaker Notes.
+   - **Cinema Pro Morph + Live Motion Engine** (`scripts/build_cinema_morph.py` & `scripts/make_live_motion_assets.py`): Full-bleed Canva editorial layouts with **Native Crop Pan & Zoom Morph**, **Liquid Curtain & Circle Wipes**, **3-Layer Parallax**, **Kinetic Timeline Ring**, **12 editorial ornaments** (`assets/editorial-ornaments/`), and **5 looping transparent animated GIFs** (`assets/animated-motion/`: spinning bronze drum, waving flag, flying peace doves, pulsing star crest, rising cinema sparks).
 4. **Verify Automatically Before Delivery**:
    - Run the verification suite after every edit:
      ```bash

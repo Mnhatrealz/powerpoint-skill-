@@ -8,6 +8,8 @@ Bộ **AI Agent Skill + Kho 3.221+ Tài nguyên Đồ họa Vector (SVG)** chuy�
 
 ![15 Visual Themes Showcase](assets/previews/themes_showcase.png)
 
+![Cinema Pro Morph & Live Motion Showcase](assets/previews/cinema_live_motion_grid.png)
+
 ![Demo 15 Slide Preview](assets/previews/demo_15_slides_grid.png)
 
 ---

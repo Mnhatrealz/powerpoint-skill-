@@ -25,3 +25,6 @@ See the root skill documentation and scripts at `../../../SKILL.md`, `../../../s
    List all 15 themes: `python scripts/build_deck.py --list-themes`
 4. Verify OpenXML Morph, 6x6 rule, white footers, and render previews:
    `python scripts/verify_deck.py demo.pptx --preview-dir previews`
+5. Generate looping transparent animated GIF motion assets (`assets/animated-motion/`) & Cinema Pro Morph decks:
+   `python scripts/make_live_motion_assets.py`
+   See `scripts/build_cinema_morph.py` for Native Crop Pan & Zoom + Liquid Curtain Wipes + Live Animated GIFs.
